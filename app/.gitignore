@@ -1,0 +1,7 @@
+# Kaggle API key - do not commit
+kaggle.json
+
+# Environment and outputs
+venv/
+output/
+data/

@@ -1,0 +1,269 @@
+{
+  "basis": "per_100g",
+  "groups": {
+    "besan_sweet_snack": {
+      "foods": [
+        "besan_laddu",
+        "boondi",
+        "dhokla"
+      ],
+      "canonical_nutrition_per_100g": {
+        "calories_kcal": 329.11,
+        "carbohydrates_g": 46.72,
+        "protein_g": 21.55,
+        "fat_g": 5.31,
+        "fiber_g": 15.15
+      },
+      "basis": "per_100g",
+      "serving_size_g": 100,
+      "notes": "Canonical profile is the average of mapped proxy ingredients."
+    },
+    "dairy_beverage": {
+      "foods": [
+        "chai"
+      ],
+      "canonical_nutrition_per_100g": {
+        "calories_kcal": 72.9,
+        "carbohydrates_g": 4.94,
+        "protein_g": 3.26,
+        "fat_g": 4.48,
+        "fiber_g": 0.0
+      },
+      "basis": "per_100g",
+      "serving_size_g": 100,
+      "notes": "Canonical profile is the average of mapped proxy ingredients."
+    },
+    "dairy_sweet": {
+      "foods": [
+        "basundi"
+      ],
+      "canonical_nutrition_per_100g": {
+        "calories_kcal": 72.9,
+        "carbohydrates_g": 4.94,
+        "protein_g": 3.26,
+        "fat_g": 4.48,
+        "fiber_g": 0.0
+      },
+      "basis": "per_100g",
+      "serving_size_g": 100,
+      "notes": "Canonical profile is the average of mapped proxy ingredients."
+    },
+    "fermented_rice_pulse": {
+      "foods": [
+        "dosa",
+        "idli"
+      ],
+      "canonical_nutrition_per_100g": {
+        "calories_kcal": 340.23,
+        "carbohydrates_g": 64.62,
+        "protein_g": 15.5,
+        "fat_g": 1.1,
+        "fiber_g": 7.37
+      },
+      "basis": "per_100g",
+      "serving_size_g": 100,
+      "notes": "Canonical profile is the average of mapped proxy ingredients."
+    },
+    "fried_snack": {
+      "foods": [
+        "aloo_tikki",
+        "paani_puri",
+        "pakoda",
+        "samosa",
+        "vada_pav"
+      ],
+      "canonical_nutrition_per_100g": {
+        "calories_kcal": 290.87,
+        "carbohydrates_g": 56.88,
+        "protein_g": 10.83,
+        "fat_g": 1.56,
+        "fiber_g": 5.03
+      },
+      "basis": "per_100g",
+      "serving_size_g": 100,
+      "notes": "Canonical profile is the average of mapped proxy ingredients."
+    },
+    "legume_curry": {
+      "foods": [
+        "chana_masala",
+        "chole_bature",
+        "dal_makhani"
+      ],
+      "canonical_nutrition_per_100g": {
+        "calories_kcal": 327.44,
+        "carbohydrates_g": 48.15,
+        "protein_g": 22.05,
+        "fat_g": 4.1,
+        "fiber_g": 14.08
+      },
+      "basis": "per_100g",
+      "serving_size_g": 100,
+      "notes": "Canonical profile is the average of mapped proxy ingredients."
+    },
+    "paneer_curry": {
+      "foods": [
+        "kadai_paneer"
+      ],
+      "canonical_nutrition_per_100g": {
+        "calories_kcal": 257.89,
+        "carbohydrates_g": 12.41,
+        "protein_g": 18.86,
+        "fat_g": 14.78,
+        "fiber_g": 0.0
+      },
+      "basis": "per_100g",
+      "serving_size_g": 100,
+      "notes": "Canonical profile is the average of mapped proxy ingredients."
+    },
+    "potato_vegetable_curry": {
+      "foods": [
+        "aloo_gobi",
+        "aloo_matar",
+        "aloo_methi",
+        "pav_bhaji"
+      ],
+      "canonical_nutrition_per_100g": {
+        "calories_kcal": 52.1,
+        "carbohydrates_g": 7.74,
+        "protein_g": 3.66,
+        "fat_g": 0.41,
+        "fiber_g": 4.16
+      },
+      "basis": "per_100g",
+      "serving_size_g": 100,
+      "notes": "Canonical profile is the average of mapped proxy ingredients."
+    },
+    "poultry": {
+      "foods": [
+        "butter_chicken",
+        "chicken_tikka"
+      ],
+      "canonical_nutrition_per_100g": {
+        "calories_kcal": 168.26,
+        "carbohydrates_g": 0.0,
+        "protein_g": 21.81,
+        "fat_g": 9.0,
+        "fiber_g": 0.0
+      },
+      "basis": "per_100g",
+      "serving_size_g": 100,
+      "notes": "Canonical profile is the average of mapped proxy ingredients."
+    },
+    "rice_based": {
+      "foods": [
+        "biryani",
+        "fried_rice"
+      ],
+      "canonical_nutrition_per_100g": {
+        "calories_kcal": 356.36,
+        "carbohydrates_g": 78.24,
+        "protein_g": 7.94,
+        "fat_g": 0.52,
+        "fiber_g": 2.81
+      },
+      "basis": "per_100g",
+      "serving_size_g": 100,
+      "notes": "Canonical profile is the average of mapped proxy ingredients."
+    },
+    "rice_snack": {
+      "foods": [
+        "bhel_puri",
+        "poha"
+      ],
+      "canonical_nutrition_per_100g": {
+        "calories_kcal": 357.79,
+        "carbohydrates_g": 77.22,
+        "protein_g": 7.46,
+        "fat_g": 1.38,
+        "fiber_g": 3.01
+      },
+      "basis": "per_100g",
+      "serving_size_g": 100,
+      "notes": "Canonical profile is the average of mapped proxy ingredients."
+    },
+    "steamed_snack": {
+      "foods": [
+        "momos"
+      ],
+      "canonical_nutrition_per_100g": {
+        "calories_kcal": 351.82,
+        "carbohydrates_g": 74.27,
+        "protein_g": 10.36,
+        "fat_g": 0.76,
+        "fiber_g": 2.76
+      },
+      "basis": "per_100g",
+      "serving_size_g": 100,
+      "notes": "Canonical profile is the average of mapped proxy ingredients."
+    },
+    "sweet_dessert": {
+      "foods": [
+        "gajar_ka_halwa",
+        "gulab_jamun",
+        "jalebi"
+      ],
+      "canonical_nutrition_per_100g": {
+        "calories_kcal": 248.57,
+        "carbohydrates_g": 58.82,
+        "protein_g": 1.58,
+        "fat_g": 0.26,
+        "fiber_g": 1.5
+      },
+      "basis": "per_100g",
+      "serving_size_g": 100,
+      "notes": "Canonical profile is the average of mapped proxy ingredients."
+    },
+    "vegetable_curry": {
+      "foods": [
+        "baingan_bharta",
+        "bhindi_masala"
+      ],
+      "canonical_nutrition_per_100g": {
+        "calories_kcal": 33.7,
+        "carbohydrates_g": 4.2,
+        "protein_g": 2.66,
+        "fat_g": 0.38,
+        "fiber_g": 4.2
+      },
+      "basis": "per_100g",
+      "serving_size_g": 100,
+      "notes": "Canonical profile is the average of mapped proxy ingredients."
+    },
+    "western_baked": {
+      "foods": [
+        "brownie",
+        "cake",
+        "pizza"
+      ],
+      "canonical_nutrition_per_100g": {
+        "calories_kcal": 351.82,
+        "carbohydrates_g": 74.27,
+        "protein_g": 10.36,
+        "fat_g": 0.76,
+        "fiber_g": 2.76
+      },
+      "basis": "per_100g",
+      "serving_size_g": 100,
+      "notes": "Canonical profile is the average of mapped proxy ingredients."
+    },
+    "wheat_flatbread": {
+      "foods": [
+        "aloo_puri",
+        "chapati",
+        "kathi_roll",
+        "naan",
+        "paratha"
+      ],
+      "canonical_nutrition_per_100g": {
+        "calories_kcal": 339.2,
+        "carbohydrates_g": 70.23,
+        "protein_g": 10.44,
+        "fat_g": 1.07,
+        "fiber_g": 6.2
+      },
+      "basis": "per_100g",
+      "serving_size_g": 100,
+      "notes": "Canonical profile is the average of mapped proxy ingredients."
+    }
+  }
+}

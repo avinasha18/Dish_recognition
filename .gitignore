@@ -1,0 +1,15 @@
+node_modules
+.env
+venv
+.venv
+__pycache__
+*.pyc
+*.pyo
+*.pyd
+*.pyw
+*.pyz
+*.pywz
+*.pyzw
+*.pyzwz
+*.pyzwzw
+Final_year_project.zip

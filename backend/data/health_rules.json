@@ -1,0 +1,37 @@
+{
+  "rules": {
+    "high_carb": {
+      "nutrient": "carbs",
+      "threshold": 40,
+      "comparison": "gte",
+      "avoid": ["diabetes"],
+      "limit": ["weight_loss"],
+      "advice": "Limit portion size and pair with protein or fiber to reduce glucose spikes."
+    },
+    "high_fat": {
+      "nutrient": "fat",
+      "threshold": 10,
+      "comparison": "gte",
+      "avoid": ["heart_disease"],
+      "limit": ["hypertension", "weight_loss"],
+      "advice": "Reduce frequency and avoid adding extra oils or butter."
+    },
+    "high_calorie": {
+      "nutrient": "calories",
+      "threshold": 350,
+      "comparison": "gte",
+      "avoid": [],
+      "limit": ["weight_loss"],
+      "advice": "Consider a smaller portion or balance with vegetables."
+    },
+    "low_fiber": {
+      "nutrient": "fiber",
+      "threshold": 3,
+      "comparison": "lte",
+      "avoid": [],
+      "limit": ["diabetes", "weight_loss"],
+      "advice": "Pair with fiber-rich sides like salad or legumes."
+    }
+  },
+  "disclaimer": "Rules are conservative and based on per-100g estimates."
+}

@@ -1,0 +1,5 @@
+{
+  "basis": "per_100g",
+  "default_serving_g": 100,
+  "notes": "Estimates are reported per 100 g. Serving sizes are not used in calculations unless explicitly enabled."
+}
